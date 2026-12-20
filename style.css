@@ -1,0 +1,11 @@
+.lock-max-tokens-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+#lock_max_tokens_input {
+    width: 120px;
+    text-align: center;
+}
